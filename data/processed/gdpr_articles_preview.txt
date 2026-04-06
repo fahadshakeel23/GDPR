@@ -1,0 +1,86 @@
+Article Number: 1
+Title: Article 1
+Text Preview: Article 1
+Subject-matter and objectives
+1. This Regulation lays down rules relating to the protection of natural persons with regard to the processing of personal data and rules relating to the free movement of personal data.
+2. This Regulation protects fundamental rights and freedoms of natural persons and in particular their right to the protection of personal data.
+3. The free movement of personal data within the Union shall be neither restricted nor prohibited for reasons connected with the 
+--------------------------------------------------------------------------------
+Article Number: 2
+Title: Article 2
+Text Preview: Article 2
+Material scope
+1. This Regulation applies to the processing of personal data wholly or partly by automated means and to the processing other than by automated means of personal data which form part of a filing system or are intended to form part of a filing system.
+2. This Regulation does not apply to the processing of personal data:
+(a)
+in the course of an activity which falls outside the scope of Union law;
+(b)
+by the Member States when carrying out activities which fall within the s
+--------------------------------------------------------------------------------
+Article Number: 3
+Title: Article 3
+Text Preview: Article 3
+Territorial scope
+1. This Regulation applies to the processing of personal data in the context of the activities of an establishment of a controller or a processor in the Union, regardless of whether the processing takes place in the Union or not.
+2. This Regulation applies to the processing of personal data of data subjects who are in the Union by a controller or processor not established in the Union, where the processing activities are related to:
+(a)
+the offering of goods or servic
+--------------------------------------------------------------------------------
+Article Number: 4
+Title: Article 4
+Text Preview: Article 4
+Definitions
+For the purposes of this Regulation:
+(1)
+‘personal data’ means any information relating to an identified or identifiable natural person (‘data subject’); an identifiable natural person is one who can be identified, directly or indirectly, in particular by reference to an identifier such as a name, an identification number, location data, an online identifier or to one or more factors specific to the physical, physiological, genetic, mental, economic, cultural or social iden
+--------------------------------------------------------------------------------
+Article Number: 5
+Title: Article 5
+Text Preview: Article 5
+Principles relating to processing of personal data
+1. Personal data shall be:
+(a)
+processed lawfully, fairly and in a transparent manner in relation to the data subject (‘lawfulness, fairness and transparency’);
+(b)
+collected for specified, explicit and legitimate purposes and not further processed in a manner that is incompatible with those purposes; further processing for archiving purposes in the public interest, scientific or historical research purposes or statistical purposes sha
+--------------------------------------------------------------------------------
+Article Number: 6
+Title: Article 6
+Text Preview: Article 6
+Lawfulness of processing
+1. Processing shall be lawful only if and to the extent that at least one of the following applies:
+(a)
+the data subject has given consent to the processing of his or her personal data for one or more specific purposes;
+(b)
+processing is necessary for the performance of a contract to which the data subject is party or in order to take steps at the request of the data subject prior to entering into a contract;
+(c)
+processing is necessary for compliance with a le
+--------------------------------------------------------------------------------
+Article Number: 7
+Title: Article 7
+Text Preview: Article 7
+Conditions for consent
+1. Where processing is based on consent, the controller shall be able to demonstrate that the data subject has consented to processing of his or her personal data.
+2. If the data subject's consent is given in the context of a written declaration which also concerns other matters, the request for consent shall be presented in a manner which is clearly distinguishable from the other matters, in an intelligible and easily accessible form, using clear and plain langu
+--------------------------------------------------------------------------------
+Article Number: 8
+Title: Article 8
+Text Preview: Article 8
+Conditions applicable to child's consent in relation to information society services
+1. Where point (a) of Article 6(1) applies, in relation to the offer of information society services directly to a child, the processing of the personal data of a child shall be lawful where the child is at least 16 years old. Where the child is below the age of 16 years, such processing shall be lawful only if and to the extent that consent is given or authorised by the holder of parental responsibili
+--------------------------------------------------------------------------------
+Article Number: 9
+Title: Article 9
+Text Preview: Article 9
+Processing of special categories of personal data
+1. Processing of personal data revealing racial or ethnic origin, political opinions, religious or philosophical beliefs, or trade union membership, and the processing of genetic data, biometric data for the purpose of uniquely identifying a natural person, data concerning health or data concerning a natural person's sex life or sexual orientation shall be prohibited.
+2. Paragraph 1 shall not apply if one of the following applies:
+(a)
+t
+--------------------------------------------------------------------------------
+Article Number: 10
+Title: Article 10
+Text Preview: Article 10
+Processing of personal data relating to criminal convictions and offences
+Processing of personal data relating to criminal convictions and offences or related security measures based on Article 6(1) shall be carried out only under the control of official authority or when the processing is authorised by Union or Member State law providing for appropriate safeguards for the rights and freedoms of data subjects. Any comprehensive register of criminal convictions shall be kept only under
+--------------------------------------------------------------------------------
