@@ -154,4 +154,4 @@ LangChain
 ChromaDB
 Sentence Transformers
 BM25 (rank-bm25)
-NumPy, Pandas
+NumPy, Pandas# GDPR
